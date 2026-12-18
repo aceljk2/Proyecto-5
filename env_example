@@ -1,0 +1,17 @@
+# PeerFlow AI local (Unidad 5) · copia este archivo como .env  (el .env NO se sube a GitHub)
+# ── Modelo local servido por OpenVINO Model Server (OVMS) ──
+LLM_BACKEND=ovms
+OVMS_URL=http://127.0.0.1:8000/v3
+OVMS_MODEL=OpenVINO/Qwen3-4B-int4-ov
+# Dispositivo con el que arrancaste OVMS (--target_device): GPU, CPU o NPU. Solo se usa para el log y la pantalla.
+OVMS_DEVICE=GPU
+MAX_TOKENS=700
+# ── Red: offline (nada sale) u openalex (solo api.openalex.org). Si lo dejas vacío se usa config/politica.json ──
+MODO_RED=offline
+# Opcional, solo con MODO_RED=openalex:
+OPENALEX_API_KEY=
+# ── Opción en la NUBE (no se usa en la demo local): LLM_BACKEND=gemini + pip install -r requirements-nube.txt ──
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-3.1-flash-lite
+# Trazas en la nube: DESACTIVADAS por política (config/politica.json → trazas_en_la_nube=false)
+LANGSMITH_TRACING=false

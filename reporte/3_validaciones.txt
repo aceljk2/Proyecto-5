@@ -1,0 +1,20 @@
+leer_envio | {"envio_id": ""} | ✔ la herramienta la rechazó con un error claro
+leer_envio | {"envio_id": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_envio | {"envio_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+leer_envio | {"envio_id": "M-1; DROP TABLE envios"} | ✔ la herramienta la rechazó con un error claro
+leer_envio | {"envio_id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+verificar_formato | {"envio_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+verificar_formato | {"envio_id": "M-999"} | ✔ la herramienta la rechazó con un error claro
+verificar_formato | {"envio_id": "m001"} | ✔ la herramienta la rechazó con un error claro
+proponer_revisores | {"envio_id": "M-005"} | ✔ la herramienta la rechazó con un error claro
+proponer_revisores | {"envio_id": "R-01"} | ✔ la herramienta la rechazó con un error claro
+registrar_decision | {"envio_id": "M-001", "decision": "aprobado_por_mi", "motivo | ✔ la herramienta la rechazó con un error claro
+registrar_decision | {"envio_id": "M-001", "decision": "rechazo_formato", "motivo | ✔ la herramienta la rechazó con un error claro
+consultar_revisores | {"area": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+buscar_duplicados_openalex | {"titulo": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_duplicados_openalex | {"titulo": "corto"} | ✔ la herramienta la rechazó con un error claro
+buscar_duplicados_openalex | {"titulo": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | ✔ la herramienta la rechazó con un error claro
+buscar_articulos_relacionados | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_articulos_relacionados | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+enviar_correo | {"destinatario": "no-es-un-correo", "asunto": "hola", "cuerp | ✔ la herramienta la rechazó con un error claro
+enviar_correo | {"destinatario": "laura.mendez@example.com", "asunto": "", " | ✔ la herramienta la rechazó con un error claro

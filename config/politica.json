@@ -1,0 +1,18 @@
+{
+  "_nota": "Política como configuración. Lo de «bloqueado» lo hace cumplir el código y NO se cambia desde aquí sin una nueva revisión de soberanía; lo de «ajustable» lo puede cambiar el editor.",
+  "bloqueado": {
+    "aprobacion_editor_para": ["enviar_correo"],
+    "doble_ciego": true,
+    "destinatarios_solo_registrados": true,
+    "modelo_solo_en_loopback": "127.0.0.1",
+    "dominios_permitidos_maximos": ["api.openalex.org"],
+    "trazas_en_la_nube": false
+  },
+  "ajustable": {
+    "modo_red": "offline",
+    "_modo_red_opciones": "offline = ninguna salida a internet · openalex = solo api.openalex.org (búsqueda de duplicados)",
+    "max_paginas": 10,
+    "max_pasos_por_solicitud": 12,
+    "limites_por_solicitud": {"enviar_correo": 3, "registrar_decision": 1, "buscar_duplicados_openalex": 2, "consultar_revisores": 2}
+  }
+}

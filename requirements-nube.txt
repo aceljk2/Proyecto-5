@@ -1,0 +1,2 @@
+# OPCIONAL · opción en la nube del HARDWARE_PLAN (si la máquina no tiene memoria suficiente). No se usa en la demo local.
+langchain-google-genai==4.6.0
