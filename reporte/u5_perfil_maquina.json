@@ -1,0 +1,18 @@
+{
+  "sistema": "Windows 10 (10.0.26300)",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "nucleos_fisicos": 12,
+  "hilos": 16,
+  "ram_total_gb": 15.7,
+  "ram_libre_gb": 1.8,
+  "openvino": {
+    "CPU": {
+      "nombre": "13th Gen Intel(R) Core(TM) i7-1360P"
+    },
+    "GPU": {
+      "nombre": "Intel(R) Iris(R) Xe Graphics (iGPU)",
+      "memoria_gb": 6.3
+    }
+  },
+  "openvino_version": "2026.5.1-23908-ab249a03430-releases/2026/5.1"
+}
