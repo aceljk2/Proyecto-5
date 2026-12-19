@@ -92,3 +92,7 @@ pruebas y evidencia · `sbom/` · `reporte/` evidencia (la de la Unidad 4 se con
 ## Seguridad
 No hay llaves en el código ni en el repositorio: `.env`, `logs/`, `models/` y las bases `.db` están en `.gitignore`
 y el empaquetador los excluye. Todos los datos son sintéticos (`@example.com`).
+
+## Enlace al video
+https://drive.google.com/file/d/1-PbntZZm1mFKg7STz4p4rYtJGKi2CmWj/view?usp=sharing
+
